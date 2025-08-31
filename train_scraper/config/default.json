@@ -1,0 +1,25 @@
+{
+  "scraping": {
+    "max_workers": 5,
+    "batch_size": 50,
+    "request_delay": [2, 5],
+    "max_retries": 3,
+    "timeout": 30,
+    "proxy_refresh_interval": 300,
+    "date_search_days": 7,
+    "user_agent_rotation": true,
+    "proxy_rotation": true
+  },
+  "data": {
+    "raw_data_dir": "data/raw",
+    "processed_data_dir": "data/processed",
+    "output_dir": "data/output",
+    "checkpoint_file": "data/checkpoint.json",
+    "log_file": "logs/train_scraper.log"
+  },
+  "api": {
+    "base_url": "https://enquiry.indianrail.gov.in/mntes/tr",
+    "user_agent_file": "config/user_agents.txt",
+    "proxy_file": "config/proxies.txt"
+  }
+}
